@@ -16,3 +16,4 @@ To let the entity down sneak for a short time.
 To throw keep sneaking. A throwbar will pop up.
 
 ![Throw](https://chojos.lewds.de/throw.gif)
+You can cancel the throw process with a right click.
