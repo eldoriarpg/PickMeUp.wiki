@@ -5,14 +5,14 @@ Pick me up allows you to pick up entites, carry them around. you can also throw 
 # Pick Up
 To pick up an entity you just need to sneak and right click on an entity with an empty hand.
 
-![How to pick up](https://chojos.lewds.de/PickUp.mp4)
+![How to pick up](https://chojos.lewds.de/PickUp.gif)
 
 # Let down
 To let the entity down sneak for a short time.
 
-![Let down](https://chojos.lewds.de/LetDown.mp4)
+![Let down](https://chojos.lewds.de/LetDown.gif)
 
 # Throw
 To throw keep sneaking. A throwbar will pop up.
 
-![Throw](https://chojos.lewds.de/throw.mp4)
+![Throw](https://chojos.lewds.de/throw.gif)
