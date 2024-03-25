@@ -19,6 +19,7 @@ carrySettings:
 mobSettings:
   ==: pickMeUpMobSettings
   # a list of mobs
+  # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
   allowedMobs:
   - PIG
   - CHICKEN
