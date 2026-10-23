@@ -1,19 +1,8 @@
-Welcome to the PickMeUp wiki!
+# Moved
 
-Pick me up allows you to pick up entites, carry them around. you can also throw them if you want.
+The Pick Me Up documentation now lives on **[docs.eldoria.de/pick-me-up](https://docs.eldoria.de/pick-me-up)**.
 
-# Pick Up
-To pick up an entity you just need to sneak and right click on an entity with an empty hand.
+- Picking up, carrying and throwing: [Picking up and throwing](https://docs.eldoria.de/pick-me-up/using)
+- Installing: [Getting started](https://docs.eldoria.de/pick-me-up/getting-started)
 
-![How to pick up](https://chojos.lewds.de/PickUp.gif)
-
-# Let down
-To let the entity down sneak for a short time.
-
-![Let down](https://chojos.lewds.de/LetDown.gif)
-
-# Throw
-To throw keep sneaking. A throwbar will pop up.
-
-![Throw](https://chojos.lewds.de/throw.gif)
-You can cancel the throw process with a right click.
+This wiki is no longer updated.
